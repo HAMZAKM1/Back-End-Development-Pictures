@@ -1,0 +1,12 @@
+Getting the current project context...
+OK
+
+Name:          Code Engine - sn-labs-hamsu2314511
+ID:            8aff9741-bf46-464b-a6d3-3ea5789dc82c
+Subdomain:     2i1k9435h6br
+Domain:        us-south.codeengine.appdomain.cloud
+Region:        us-south
+
+Kubernetes Config:
+Context:                       2i1k9435h6br
+Environment Variable:  export KUBECONFIG="/home/theia/.bluemix/plugins/code-engine/Code Engine - sn-labs-hamsu2314511-8aff9741-bf46-464b-a6d3-3ea5789dc82c.yaml"
